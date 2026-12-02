@@ -43,23 +43,28 @@ export default function AdminLogin() {
 
         <form onSubmit={handleLogin} className="space-y-4">
           <div>
-            <label className="block text-xs font-bold text-slate-400 uppercase tracking-widest mb-2">Email</label>
+            <label htmlFor="admin-email" className="block text-xs font-bold text-slate-400 uppercase tracking-widest mb-2">Email</label>
             <input 
+              id="admin-email"
               type="email" 
+              inputMode="email"
+              autoComplete="email"
               required
               value={email}
               onChange={e => setEmail(e.target.value)}
-              className="w-full bg-[#05101A] border border-[#1a365d] rounded-xl px-4 py-3 font-medium text-white focus:border-[#FBBF24]/50 focus:ring-1 focus:ring-[#FBBF24]/50 outline-none transition-all"
+              className="w-full bg-[#05101A] border border-[#1a365d] rounded-xl px-4 py-3 font-medium text-white focus:border-[#FBBF24]/50 focus:ring-1 focus:ring-[#FBBF24]/50 outline-none transition-colors"
             />
           </div>
           <div>
-            <label className="block text-xs font-bold text-slate-400 uppercase tracking-widest mb-2">Password</label>
+            <label htmlFor="admin-password" className="block text-xs font-bold text-slate-400 uppercase tracking-widest mb-2">Password</label>
             <input 
+              id="admin-password"
               type="password" 
+              autoComplete="current-password"
               required
               value={password}
               onChange={e => setPassword(e.target.value)}
-              className="w-full bg-[#05101A] border border-[#1a365d] rounded-xl px-4 py-3 font-medium text-white focus:border-[#FBBF24]/50 focus:ring-1 focus:ring-[#FBBF24]/50 outline-none transition-all"
+              className="w-full bg-[#05101A] border border-[#1a365d] rounded-xl px-4 py-3 font-medium text-white focus:border-[#FBBF24]/50 focus:ring-1 focus:ring-[#FBBF24]/50 outline-none transition-colors"
             />
           </div>
           <button 

@@ -39,7 +39,7 @@
 }
 
 html {
-  scroll-behavior: smooth;
+  overflow-x: clip;
 }
 
 body {
@@ -48,7 +48,7 @@ body {
   color: var(--color-ocean-deep);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 h1, h2, h3, h4 {
@@ -80,4 +80,311 @@ h1, h2, h3, h4 {
   -webkit-backdrop-filter: blur(20px);
   border: 1px solid rgba(255, 255, 255, 0.15);
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.1);
+}
+
+/* ─── Sticky Scroll Services (TanDent style port) ─── */
+.services-sticky {
+  background: var(--color-ocean-deep);
+}
+
+.services-header {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.services-container {
+  position: relative;
+}
+
+.services-stick {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  display: flex;
+  overflow: hidden;
+}
+
+.services-text-panel {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.services-progress {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.services-progress-dot {
+  height: 4px;
+  border-radius: 9999px;
+  transition: all 0.5s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.services-progress-dot.active {
+  width: 2rem;
+  background: var(--color-gold);
+}
+
+.services-progress-dot.inactive {
+  width: 0.5rem;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.services-image-panel {
+  width: 50%;
+  position: relative;
+}
+
+.services-image-panel img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.services-image-gradient {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, var(--color-ocean-deep), rgba(10, 37, 64, 0.3) 50%, transparent);
+  z-index: 1;
+}
+
+.service-price-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1.25rem;
+  border: 1px solid rgba(212, 168, 67, 0.3);
+  border-radius: 9999px;
+  color: var(--color-gold);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  background: rgba(212, 168, 67, 0.05);
+}
+
+.service-price-dot {
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background: var(--color-gold);
+  animation: pulse-dot 2s infinite;
+}
+
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.5; transform: scale(0.8); }
+}
+
+/* ─── Codrops Sticky Grid Scroll ─── */
+.block--main {
+  position: relative;
+  height: 425vh; /* Gives ScrollTrigger runway to scrub the animation */
+  z-index: 10;
+}
+
+.block__wrapper {
+  position: sticky;
+  top: 0;
+  padding: 0;
+  will-change: transform;
+  overflow: hidden;
+  height: 100vh;
+}
+
+.content {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100vh;
+  text-align: center;
+  z-index: 1;
+}
+
+.content__title {
+  width: 100%;
+  max-width: 924px;
+  font-family: var(--font-serif);
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+.content__description {
+  width: 100%;
+  max-width: 550px;
+  margin-top: 24px;
+  font-size: 1.125rem;
+  line-height: 1.6;
+}
+
+.content__button {
+  margin-top: 32px;
+}
+
+.gallery {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate3d(-50%, -50%, 0);
+  width: 100%;
+  max-width: 736px;
+  padding: 0 20px;
+}
+
+.gallery__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  column-gap: 2vw;
+  row-gap: 2vw;
+  will-change: transform;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.gallery__item {
+  width: 100%;
+  aspect-ratio: 1;
+  will-change: transform;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.gallery__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  background-color: #111;
+}
+
+/* ─── Modern Form Controls & Native Dialog Modal ─── */
+.g8-form-input,
+.g8-form-textarea {
+  width: 100%;
+  background: #f8fafc;
+  border: 1px solid rgba(10, 37, 64, 0.14);
+  border-radius: 1rem;
+  padding: 0.9rem 1.15rem;
+  font-size: max(1rem, 1em);
+  font-weight: 500;
+  color: #0a2540;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.g8-form-input:focus-visible,
+.g8-form-textarea:focus-visible {
+  outline: none;
+  border-color: #d4a843;
+  box-shadow: 0 0 0 3px rgba(251, 191, 36, 0.28);
+}
+
+.g8-form-input:user-invalid,
+.g8-form-textarea:user-invalid {
+  border-color: #dc2626;
+}
+
+.g8-form-textarea {
+  min-height: 120px;
+  resize: vertical;
+  field-sizing: content;
+}
+
+dialog.g8-room-dialog {
+  margin: auto;
+  padding: 0;
+  border: 1px solid rgba(251, 191, 36, 0.35);
+  border-radius: 1.5rem;
+  width: min(640px, calc(100vw - 2rem));
+  max-height: min(88dvh, 760px);
+  background: #0a2540;
+  color: #ffffff;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  box-shadow: 0 32px 80px rgba(0, 0, 0, 0.55);
+}
+
+dialog.g8-room-dialog::backdrop {
+  background: rgba(5, 16, 26, 0.72);
+}
+
+@media (max-width: 640px) {
+  dialog.g8-room-dialog {
+    margin: auto 0 0 0;
+    width: 100vw;
+    max-width: 100vw;
+    max-height: 86dvh;
+    border-radius: 1.5rem 1.5rem 0 0;
+    border-bottom: none;
+  }
+}
+
+html:has(dialog[open]) {
+  overflow: hidden;
+}
+
+body:has(dialog[open]) .g8-handheld-dock {
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(16px);
+}
+
+.g8-handheld-dock {
+  display: none;
+}
+
+@media (max-width: 640px) {
+  .g8-handheld-dock {
+    position: fixed;
+    left: 1rem;
+    right: 1rem;
+    bottom: max(0.85rem, env(safe-area-inset-bottom));
+    z-index: 90;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.35rem;
+    padding: 0.4rem;
+    border-radius: 999px;
+    background: rgba(10, 37, 64, 0.95);
+    border: 1px solid rgba(251, 191, 36, 0.4);
+    box-shadow: 0 14px 36px rgba(0, 0, 0, 0.32);
+    transition: opacity 0.2s ease, transform 0.2s ease;
+  }
+
+  .g8-dock-item {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.3rem;
+    min-height: 44px;
+    border-radius: 999px;
+    color: rgba(255, 255, 255, 0.92);
+    font-size: 0.76rem;
+    font-weight: 700;
+    text-decoration: none;
+  }
+
+  .g8-dock-item--cta {
+    background: #fbbf24;
+    color: #0a2540;
+  }
+
+  body {
+    padding-bottom: 5.5rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }

@@ -1,7 +1,6 @@
 import { useState, useEffect } from 'react';
 import { supabase } from './lib/supabase';
-import { LogOut, ClipboardCheck, CalendarDays, BarChart2, BedDouble, Plus, Bell } from 'lucide-react';
-import WalkInBookingModal from './components/WalkInBookingModal';
+import { LogOut, ClipboardCheck, CalendarDays, BarChart2, BedDouble, Bell } from 'lucide-react';
 import AdminLogin from './components/admin/AdminLogin';
 import VerificationsView from './components/admin/VerificationsView';
 import TapeChartView from './components/admin/TapeChartView';
@@ -12,7 +11,6 @@ export default function Admin() {
   const [session, setSession] = useState<any>(null);
   const [loading, setLoading] = useState(true);
   const [activeView, setActiveView] = useState('verifications');
-  const [showWalkInModal, setShowWalkInModal] = useState(false);
 
   useEffect(() => {
     supabase.auth.getSession().then(({ data: { session } }) => {
@@ -54,12 +52,6 @@ export default function Admin() {
         </div>
         
         <div className="px-4 pt-4">
-          <button 
-            onClick={() => setShowWalkInModal(true)} 
-            className="w-full flex items-center justify-center px-4 py-3 rounded-xl text-sm font-bold bg-[#FBBF24] hover:bg-[#f59e0b] text-[#0A2540] transition-all gap-2 shadow-[0_0_15px_rgba(251,191,36,0.2)]"
-          >
-            <Plus className="w-4 h-4" /> Book Walk-In
-          </button>
         </div>
 
         <nav className="flex-1 py-6 px-4 space-y-2">
@@ -115,11 +107,6 @@ export default function Admin() {
           {activeView === 'accommodations' && <AccommodationsView />}
         </div>
       </main>
-
-      <WalkInBookingModal 
-        isOpen={showWalkInModal} 
-        onClose={() => setShowWalkInModal(false)} 
-      />
     </div>
   );
 }

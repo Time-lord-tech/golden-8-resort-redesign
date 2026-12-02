@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Menu, X, ArrowRight } from 'lucide-react';
+import { Menu, X, PhoneCall } from 'lucide-react';
 
 export default function Navbar() {
   const [open, setOpen] = useState(false);
@@ -136,17 +136,20 @@ export default function Navbar() {
         </nav>
 
         <a
-          href="#booking"
-          className="hidden md:inline-flex items-center gap-2 bg-yellow-500 text-white px-6 py-3 rounded-xl text-sm font-bold hover:bg-yellow-400 hover:scale-[0.98] active:scale-95 transition-all shadow-lg shadow-yellow-500/30"
+          href="tel:09552916249"
+          aria-label="Call 0955-291-6249 to reserve"
+          className="hidden md:inline-flex items-center gap-2 bg-[#FBBF24] text-[#0A2540] px-6 py-3 rounded-xl text-sm font-bold hover:bg-[#fcd34d] transition-colors shadow-lg shadow-yellow-500/25"
         >
-          Book Now <ArrowRight size={14} />
+          <PhoneCall size={14} /> Call 0955-291-6249
         </a>
 
         <button
-          className="md:hidden p-2"
+          type="button"
+          className="md:hidden p-2.5 min-w-[44px] min-h-[44px] inline-flex items-center justify-center"
           style={{ color: scrolled && isLight ? '#0A2540' : 'white' }}
           onClick={() => setOpen(!open)}
           aria-label="Toggle menu"
+          aria-expanded={open}
         >
           {open ? <X size={24} /> : <Menu size={24} />}
         </button>
@@ -172,15 +175,24 @@ export default function Navbar() {
               </a>
             ))}
             <a
-              href="#booking"
+              href="tel:09552916249"
               onClick={() => { setOpen(false); }}
-              className="bg-yellow-500 text-white px-6 py-3 rounded-xl font-bold text-center"
+              className="bg-[#FBBF24] text-[#0A2540] px-6 py-3.5 rounded-xl font-bold text-center inline-flex justify-center items-center gap-2"
             >
-              Book Your Stay
+              <PhoneCall size={18} /> Call 0955-291-6249
             </a>
           </motion.div>
         )}
       </AnimatePresence>
+
+      {/* Handheld Quick-Reserve Dock (<= 640px) */}
+      <nav className="g8-handheld-dock" aria-label="Handheld quick resort bar">
+        <a href="#rooms" className="g8-dock-item">Rooms</a>
+        <a href="#amenities" className="g8-dock-item">Amenities</a>
+        <a href="tel:09552916249" className="g8-dock-item g8-dock-item--cta">
+          <PhoneCall size={14} /> Call Resort
+        </a>
+      </nav>
     </header>
   );
 }

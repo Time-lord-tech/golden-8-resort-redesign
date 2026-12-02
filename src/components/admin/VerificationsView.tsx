@@ -69,14 +69,12 @@ function OrdersTable({ filterStatus }: OrdersTableProps) {
            roomTitle.includes(query);
   });
 
-  const getGroupedOrders = () => {
-    const groups: Record<string, any[]> = {};
-    filteredOrders.forEach(order => {
-      const ref = order.booking_ref || order.reference_number || 'UNKNOWN';
-      if (!groups[ref]) groups[ref] = [];
-      groups[ref].push(order);
-    });
-    return Object.entries(groups);
+  const getGroupedOrders = (): Array<[string, any[]]> => {
+    const grouped = Object.groupBy(
+      filteredOrders,
+      (order) => order.booking_ref || order.reference_number || 'UNKNOWN'
+    );
+    return Object.entries(grouped).map(([ref, items]) => [ref, items ?? []]);
   };
 
   if (loading) return <div className="text-center py-20 text-slate-500 font-medium animate-pulse">Loading orders...</div>;

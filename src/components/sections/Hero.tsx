@@ -54,10 +54,11 @@ export default function Hero() {
           </p>
           <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4">
             <a
-              href="#booking"
-              className="inline-flex items-center gap-3 bg-yellow-500 text-white px-8 sm:px-10 py-3.5 sm:py-4 rounded-2xl font-bold text-sm sm:text-base hover:bg-yellow-400 hover:-translate-y-1 active:translate-y-0 transition-all shadow-2xl shadow-yellow-500/20"
+              href="tel:09552916249"
+              aria-label="Call 0955-291-6249 to reserve"
+              className="inline-flex items-center gap-3 bg-[#FBBF24] text-[#0A2540] px-8 sm:px-10 py-3.5 sm:py-4 rounded-2xl font-bold text-sm sm:text-base hover:bg-[#fcd34d] hover:-translate-y-0.5 active:translate-y-0 transition-[transform,background-color] shadow-2xl shadow-yellow-500/20"
             >
-              Book Your Stay <ArrowRight size={18} />
+              Call to Reserve <ArrowRight size={18} />
             </a>
             <a
               href="#about"
