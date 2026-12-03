@@ -5,8 +5,8 @@
     "semantic_hash": ""
   },
   "C:\\Users\\Admin\\Documents\\WebProjects\\golden-8-resort\\package.json": {
-    "mtime": 1774764865.5052514,
-    "ast_hash": "7e85417cd1aede61f0b827518618db0e",
+    "mtime": 1782033648.5947125,
+    "ast_hash": "4ca8bad34d601a46a03b5525eed99e91",
     "semantic_hash": ""
   },
   "C:\\Users\\Admin\\Documents\\WebProjects\\golden-8-resort\\postcss.config.js": {
@@ -15,8 +15,8 @@
     "semantic_hash": ""
   },
   "C:\\Users\\Admin\\Documents\\WebProjects\\golden-8-resort\\tsconfig.app.json": {
-    "mtime": 1774078512.1965868,
-    "ast_hash": "1079e34c0d979ff4e9c96e544b296d8f",
+    "mtime": 1796226948.3474987,
+    "ast_hash": "f479afd44c09f7ab31aa2e5b8b39b6bf",
     "semantic_hash": ""
   },
   "C:\\Users\\Admin\\Documents\\WebProjects\\golden-8-resort\\tsconfig.json": {
@@ -30,8 +30,8 @@
     "semantic_hash": ""
   },
   "C:\\Users\\Admin\\Documents\\WebProjects\\golden-8-resort\\vercel.json": {
-    "mtime": 1775365750.5286632,
-    "ast_hash": "2e154cc57ea1ad4eb2e82aec029594f0",
+    "mtime": 1796226951.4617436,
+    "ast_hash": "87ec722c4e0664aa361da36343678845",
     "semantic_hash": ""
   },
   "C:\\Users\\Admin\\Documents\\WebProjects\\golden-8-resort\\vite.config.ts": {
@@ -40,23 +40,18 @@
     "semantic_hash": ""
   },
   "C:\\Users\\Admin\\Documents\\WebProjects\\golden-8-resort\\src\\Admin.tsx": {
-    "mtime": 1780852749.4733891,
-    "ast_hash": "ae214bcfda0687bddcd957e0d0aed827",
+    "mtime": 1782033842.932855,
+    "ast_hash": "06ae46ae8b059b55082cfde89a0e5c9c",
     "semantic_hash": ""
   },
   "C:\\Users\\Admin\\Documents\\WebProjects\\golden-8-resort\\src\\App.tsx": {
-    "mtime": 1780852754.2692688,
-    "ast_hash": "9cd6db2b7a9d91f930cde030bf1da14c",
+    "mtime": 1782033711.4082088,
+    "ast_hash": "3023b36c5b4cb67939e77e7d374d59fa",
     "semantic_hash": ""
   },
   "C:\\Users\\Admin\\Documents\\WebProjects\\golden-8-resort\\src\\main.tsx": {
     "mtime": 1774764925.8054311,
     "ast_hash": "548573b4ef6cb2dd1dd45b27afc1bef1",
-    "semantic_hash": ""
-  },
-  "C:\\Users\\Admin\\Documents\\WebProjects\\golden-8-resort\\src\\components\\BookingManager.tsx": {
-    "mtime": 1780851777.2499735,
-    "ast_hash": "d1654463bf7f53699b2feb92c9046e21",
     "semantic_hash": ""
   },
   "C:\\Users\\Admin\\Documents\\WebProjects\\golden-8-resort\\src\\components\\ui\\circular-gallery.tsx": {
@@ -70,8 +65,8 @@
     "semantic_hash": ""
   },
   "C:\\Users\\Admin\\Documents\\WebProjects\\golden-8-resort\\index.html": {
-    "mtime": 1780394013.1869113,
-    "ast_hash": "c4f4e64c19067b43ed7ec44be879b00d",
+    "mtime": 1796226950.6392453,
+    "ast_hash": "368b8788501d27f4299f015948524c7c",
     "semantic_hash": ""
   },
   "C:\\Users\\Admin\\Documents\\WebProjects\\golden-8-resort\\.agent\\workflows\\lead-generation-enrichment.md": {
@@ -344,19 +339,14 @@
     "ast_hash": "f55bd6390ab4a03a9469b2bf916b98f5",
     "semantic_hash": ""
   },
-  "C:\\Users\\Admin\\Documents\\WebProjects\\golden-8-resort\\src\\components\\WalkInBookingModal.tsx": {
-    "mtime": 1780854864.9304986,
-    "ast_hash": "eac8c2b5ecd945f60fd586c33372d5d0",
-    "semantic_hash": ""
-  },
   "C:\\Users\\Admin\\Documents\\WebProjects\\golden-8-resort\\src\\components\\admin\\AccommodationsView.tsx": {
     "mtime": 1780852716.9983213,
     "ast_hash": "8f2059b408b6fd34f78c76053255997e",
     "semantic_hash": ""
   },
   "C:\\Users\\Admin\\Documents\\WebProjects\\golden-8-resort\\src\\components\\admin\\AdminLogin.tsx": {
-    "mtime": 1780852668.7116842,
-    "ast_hash": "080e7ea800a4b37a97ec9b967afaba34",
+    "mtime": 1796226949.172366,
+    "ast_hash": "6e5be9f5b7213570642ed8dedc543520",
     "semantic_hash": ""
   },
   "C:\\Users\\Admin\\Documents\\WebProjects\\golden-8-resort\\src\\components\\admin\\AnalyticsView.tsx": {
@@ -370,18 +360,18 @@
     "semantic_hash": ""
   },
   "C:\\Users\\Admin\\Documents\\WebProjects\\golden-8-resort\\src\\components\\admin\\VerificationsView.tsx": {
-    "mtime": 1780852777.9299357,
-    "ast_hash": "7b7ddb8e4f8b47ff7d12a992aeb6b448",
+    "mtime": 1796226949.843542,
+    "ast_hash": "7848a282ed32b4267d96968fc41575cb",
     "semantic_hash": ""
   },
   "C:\\Users\\Admin\\Documents\\WebProjects\\golden-8-resort\\src\\components\\sections\\About.tsx": {
-    "mtime": 1780852783.5288887,
-    "ast_hash": "4743cb6c8747304f36b3773429d3a687",
+    "mtime": 1796312583.5034287,
+    "ast_hash": "dca1ce632ccb3cf2de8801d4aec1c97d",
     "semantic_hash": ""
   },
   "C:\\Users\\Admin\\Documents\\WebProjects\\golden-8-resort\\src\\components\\sections\\Contact.tsx": {
-    "mtime": 1780852789.1122236,
-    "ast_hash": "e9b3811f5e2db6898b67c00226dbc3b0",
+    "mtime": 1796312587.5377948,
+    "ast_hash": "59c248057692dd84f9736c07e4a1186b",
     "semantic_hash": ""
   },
   "C:\\Users\\Admin\\Documents\\WebProjects\\golden-8-resort\\src\\components\\sections\\Footer.tsx": {
@@ -395,8 +385,8 @@
     "semantic_hash": ""
   },
   "C:\\Users\\Admin\\Documents\\WebProjects\\golden-8-resort\\src\\components\\sections\\Hero.tsx": {
-    "mtime": 1780852901.5913627,
-    "ast_hash": "8832ea7e18b3a1ddd8fcba8747f309f4",
+    "mtime": 1796312575.4318142,
+    "ast_hash": "e4a58b8839200812fc6b6c86a6b78f71",
     "semantic_hash": ""
   },
   "C:\\Users\\Admin\\Documents\\WebProjects\\golden-8-resort\\src\\components\\sections\\Marquee.tsx": {
@@ -405,18 +395,18 @@
     "semantic_hash": ""
   },
   "C:\\Users\\Admin\\Documents\\WebProjects\\golden-8-resort\\src\\components\\sections\\Navbar.tsx": {
-    "mtime": 1780852516.4584396,
-    "ast_hash": "c97430166b4f99b61c84b5e2a7611ddd",
+    "mtime": 1796312660.6645508,
+    "ast_hash": "f439b4d7be45323e66a55905e84fecd2",
     "semantic_hash": ""
   },
   "C:\\Users\\Admin\\Documents\\WebProjects\\golden-8-resort\\src\\components\\sections\\Reviews.tsx": {
-    "mtime": 1780852921.17427,
-    "ast_hash": "51b3ad7fbfef6d9ced997c92c99feea6",
+    "mtime": 1796312586.1766398,
+    "ast_hash": "5175ced94acf8ed7a81732f7bd14c520",
     "semantic_hash": ""
   },
   "C:\\Users\\Admin\\Documents\\WebProjects\\golden-8-resort\\src\\components\\sections\\Rooms.tsx": {
-    "mtime": 1780852929.1528444,
-    "ast_hash": "39abfe4ab0deda7fc44dfe84002f5d87",
+    "mtime": 1796312584.821309,
+    "ast_hash": "2bdb2aa9feef92186d8581d14bc03f7a",
     "semantic_hash": ""
   },
   "C:\\Users\\Admin\\Documents\\WebProjects\\golden-8-resort\\src\\components\\sections\\Stats.tsx": {
@@ -425,13 +415,18 @@
     "semantic_hash": ""
   },
   "C:\\Users\\Admin\\Documents\\WebProjects\\golden-8-resort\\src\\components\\sections\\StickyScroll.tsx": {
-    "mtime": 1780852945.9825919,
-    "ast_hash": "d5761ff7c1182ce3bb6c52ca68662dba",
+    "mtime": 1782035859.7688944,
+    "ast_hash": "37b2e69286da720ea4e55bb8d267945a",
     "semantic_hash": ""
   },
   "C:\\Users\\Admin\\Documents\\WebProjects\\golden-8-resort\\src\\data\\resortData.ts": {
     "mtime": 1780852504.8248649,
     "ast_hash": "6c3e1895bb38be68ddb0b97d387befa3",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\Admin\\Documents\\WebProjects\\golden-8-resort\\src\\components\\sections\\StickyGridScroll.tsx": {
+    "mtime": 1782033857.361848,
+    "ast_hash": "3409ac897a21d06bc518a201111ae449",
     "semantic_hash": ""
   }
 }

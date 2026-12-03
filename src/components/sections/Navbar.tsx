@@ -80,16 +80,15 @@ export default function Navbar() {
   };
 
   const linkColor = scrolled && isLight ? 'rgba(10,37,64,0.75)' : 'rgba(255,255,255,0.85)';
-  const glowColor = '#F59E0B';
 
   return (
     <header
-      className={`fixed top-0 left-0 right-0 z-[100] transition-all duration-500 ${
+      className={`fixed top-0 left-0 right-0 z-[100] transition-[padding] duration-300 ${
         scrolled ? 'py-3' : 'py-6'
       }`}
     >
       <div
-        className="max-w-7xl mx-auto px-6 flex items-center justify-between rounded-2xl transition-all duration-500"
+        className="max-w-7xl mx-auto px-6 flex items-center justify-between rounded-2xl transition-[background-color,border-color,box-shadow] duration-300"
         style={scrolled ? (isLight ? lightGlass : darkGlass) : {}}
       >
         {/* Logo */}
@@ -118,20 +117,14 @@ export default function Navbar() {
         {/* Desktop Nav */}
         <nav className="hidden md:flex items-center gap-8">
           {links.map((l) => (
-            <motion.a
+            <a
               key={l.href}
               href={l.href}
               style={{ color: linkColor }}
-              className="text-[11px] uppercase tracking-widest font-semibold"
-              whileHover={{
-                scale: 1.18,
-                color: glowColor,
-                textShadow: '0 0 12px rgba(245,158,11,0.9), 0 0 24px rgba(245,158,11,0.5)',
-              }}
-              transition={{ type: 'spring', stiffness: 400, damping: 15 }}
+              className="text-sm font-medium hover:opacity-100 transition-opacity"
             >
               {l.label}
-            </motion.a>
+            </a>
           ))}
         </nav>
 

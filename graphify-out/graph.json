@@ -18,7 +18,7 @@
       "source_file": "package.json",
       "source_location": "L1",
       "id": "package_json",
-      "community": 5,
+      "community": 16,
       "norm_label": "package.json"
     },
     {
@@ -27,7 +27,7 @@
       "source_file": "package.json",
       "source_location": "L2",
       "id": "golden_8_resort_package_name",
-      "community": 5,
+      "community": 16,
       "norm_label": "name"
     },
     {
@@ -36,7 +36,7 @@
       "source_file": "package.json",
       "source_location": "L3",
       "id": "golden_8_resort_package_private",
-      "community": 5,
+      "community": 16,
       "norm_label": "private"
     },
     {
@@ -45,7 +45,7 @@
       "source_file": "package.json",
       "source_location": "L4",
       "id": "golden_8_resort_package_version",
-      "community": 5,
+      "community": 16,
       "norm_label": "version"
     },
     {
@@ -54,7 +54,7 @@
       "source_file": "package.json",
       "source_location": "L5",
       "id": "golden_8_resort_package_type",
-      "community": 5,
+      "community": 16,
       "norm_label": "type"
     },
     {
@@ -63,7 +63,7 @@
       "source_file": "package.json",
       "source_location": "L6",
       "id": "golden_8_resort_package_scripts",
-      "community": 5,
+      "community": 16,
       "norm_label": "scripts"
     },
     {
@@ -72,7 +72,7 @@
       "source_file": "package.json",
       "source_location": "L7",
       "id": "golden_8_resort_package_scripts_dev",
-      "community": 5,
+      "community": 16,
       "norm_label": "dev"
     },
     {
@@ -81,7 +81,7 @@
       "source_file": "package.json",
       "source_location": "L8",
       "id": "golden_8_resort_package_scripts_build",
-      "community": 5,
+      "community": 16,
       "norm_label": "build"
     },
     {
@@ -90,7 +90,7 @@
       "source_file": "package.json",
       "source_location": "L9",
       "id": "golden_8_resort_package_scripts_lint",
-      "community": 5,
+      "community": 16,
       "norm_label": "lint"
     },
     {
@@ -99,7 +99,7 @@
       "source_file": "package.json",
       "source_location": "L10",
       "id": "golden_8_resort_package_scripts_preview",
-      "community": 5,
+      "community": 16,
       "norm_label": "preview"
     },
     {
@@ -112,10 +112,19 @@
       "norm_label": "dependencies"
     },
     {
-      "label": "@supabase/supabase-js",
+      "label": "@gsap/react",
       "file_type": "code",
       "source_file": "package.json",
       "source_location": "L13",
+      "id": "golden_8_resort_package_dependencies_gsap_react",
+      "community": 5,
+      "norm_label": "@gsap/react"
+    },
+    {
+      "label": "@supabase/supabase-js",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L14",
       "id": "golden_8_resort_package_dependencies_supabase_supabase_js",
       "community": 5,
       "norm_label": "@supabase/supabase-js"
@@ -124,7 +133,7 @@
       "label": "@tailwindcss/postcss",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L14",
+      "source_location": "L15",
       "id": "golden_8_resort_package_dependencies_tailwindcss_postcss",
       "community": 5,
       "norm_label": "@tailwindcss/postcss"
@@ -133,16 +142,25 @@
       "label": "framer-motion",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L15",
+      "source_location": "L16",
       "id": "golden_8_resort_package_dependencies_framer_motion",
       "community": 5,
       "norm_label": "framer-motion"
     },
     {
+      "label": "gsap",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L17",
+      "id": "golden_8_resort_package_dependencies_gsap",
+      "community": 5,
+      "norm_label": "gsap"
+    },
+    {
       "label": "lenis",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L16",
+      "source_location": "L18",
       "id": "golden_8_resort_package_dependencies_lenis",
       "community": 5,
       "norm_label": "lenis"
@@ -151,7 +169,7 @@
       "label": "lucide-react",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L17",
+      "source_location": "L19",
       "id": "golden_8_resort_package_dependencies_lucide_react",
       "community": 5,
       "norm_label": "lucide-react"
@@ -160,7 +178,7 @@
       "label": "react",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L18",
+      "source_location": "L20",
       "id": "golden_8_resort_package_dependencies_react",
       "community": 5,
       "norm_label": "react"
@@ -169,7 +187,7 @@
       "label": "react-dom",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L19",
+      "source_location": "L21",
       "id": "golden_8_resort_package_dependencies_react_dom",
       "community": 5,
       "norm_label": "react-dom"
@@ -178,7 +196,7 @@
       "label": "react-router-dom",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L20",
+      "source_location": "L22",
       "id": "golden_8_resort_package_dependencies_react_router_dom",
       "community": 5,
       "norm_label": "react-router-dom"
@@ -187,7 +205,7 @@
       "label": "tailwindcss",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L21",
+      "source_location": "L23",
       "id": "golden_8_resort_package_dependencies_tailwindcss",
       "community": 5,
       "norm_label": "tailwindcss"
@@ -196,7 +214,7 @@
       "label": "devDependencies",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L23",
+      "source_location": "L25",
       "id": "golden_8_resort_package_devdependencies",
       "community": 3,
       "norm_label": "devdependencies"
@@ -205,7 +223,7 @@
       "label": "@eslint/js",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L24",
+      "source_location": "L26",
       "id": "golden_8_resort_package_devdependencies_eslint_js",
       "community": 3,
       "norm_label": "@eslint/js"
@@ -214,7 +232,7 @@
       "label": "@types/node",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L25",
+      "source_location": "L27",
       "id": "golden_8_resort_package_devdependencies_types_node",
       "community": 3,
       "norm_label": "@types/node"
@@ -223,7 +241,7 @@
       "label": "@types/react",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L26",
+      "source_location": "L28",
       "id": "golden_8_resort_package_devdependencies_types_react",
       "community": 3,
       "norm_label": "@types/react"
@@ -232,7 +250,7 @@
       "label": "@types/react-dom",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L27",
+      "source_location": "L29",
       "id": "golden_8_resort_package_devdependencies_types_react_dom",
       "community": 3,
       "norm_label": "@types/react-dom"
@@ -241,7 +259,7 @@
       "label": "@vitejs/plugin-react",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L28",
+      "source_location": "L30",
       "id": "golden_8_resort_package_devdependencies_vitejs_plugin_react",
       "community": 3,
       "norm_label": "@vitejs/plugin-react"
@@ -250,7 +268,7 @@
       "label": "eslint",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L29",
+      "source_location": "L31",
       "id": "golden_8_resort_package_devdependencies_eslint",
       "community": 3,
       "norm_label": "eslint"
@@ -259,7 +277,7 @@
       "label": "eslint-plugin-react-hooks",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L30",
+      "source_location": "L32",
       "id": "golden_8_resort_package_devdependencies_eslint_plugin_react_hooks",
       "community": 3,
       "norm_label": "eslint-plugin-react-hooks"
@@ -268,7 +286,7 @@
       "label": "eslint-plugin-react-refresh",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L31",
+      "source_location": "L33",
       "id": "golden_8_resort_package_devdependencies_eslint_plugin_react_refresh",
       "community": 3,
       "norm_label": "eslint-plugin-react-refresh"
@@ -277,7 +295,7 @@
       "label": "globals",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L32",
+      "source_location": "L34",
       "id": "golden_8_resort_package_devdependencies_globals",
       "community": 3,
       "norm_label": "globals"
@@ -286,7 +304,7 @@
       "label": "typescript",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L33",
+      "source_location": "L35",
       "id": "golden_8_resort_package_devdependencies_typescript",
       "community": 3,
       "norm_label": "typescript"
@@ -295,7 +313,7 @@
       "label": "typescript-eslint",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L34",
+      "source_location": "L36",
       "id": "golden_8_resort_package_devdependencies_typescript_eslint",
       "community": 3,
       "norm_label": "typescript-eslint"
@@ -304,7 +322,7 @@
       "label": "vite",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L35",
+      "source_location": "L37",
       "id": "golden_8_resort_package_devdependencies_vite",
       "community": 3,
       "norm_label": "vite"
@@ -769,6 +787,15 @@
       "norm_label": "rewrites"
     },
     {
+      "label": "headers",
+      "file_type": "code",
+      "source_file": "vercel.json",
+      "source_location": "L11",
+      "id": "golden_8_resort_vercel_headers",
+      "community": 7,
+      "norm_label": "headers"
+    },
+    {
       "label": "vite.config.ts",
       "file_type": "code",
       "source_file": "vite.config.ts",
@@ -790,7 +817,7 @@
       "label": "Admin()",
       "file_type": "code",
       "source_file": "src/Admin.tsx",
-      "source_location": "L11",
+      "source_location": "L10",
       "id": "src_admin_admin",
       "community": 4,
       "norm_label": "admin()"
@@ -808,7 +835,7 @@
       "label": "App()",
       "file_type": "code",
       "source_file": "src/App.tsx",
-      "source_location": "L16",
+      "source_location": "L19",
       "id": "src_app_app",
       "community": 1,
       "norm_label": "app()"
@@ -819,80 +846,8 @@
       "source_file": "src/main.tsx",
       "source_location": "L1",
       "id": "src_main_tsx",
-      "community": 1,
+      "community": 4,
       "norm_label": "main.tsx"
-    },
-    {
-      "label": "BookingManager.tsx",
-      "file_type": "code",
-      "source_file": "src/components/BookingManager.tsx",
-      "source_location": "L1",
-      "id": "src_components_bookingmanager_tsx",
-      "community": 4,
-      "norm_label": "bookingmanager.tsx"
-    },
-    {
-      "label": "Room",
-      "file_type": "code",
-      "source_file": "src/components/BookingManager.tsx",
-      "source_location": "L6",
-      "id": "components_bookingmanager_room",
-      "community": 4,
-      "norm_label": "room"
-    },
-    {
-      "label": "RoomSelection",
-      "file_type": "code",
-      "source_file": "src/components/BookingManager.tsx",
-      "source_location": "L17",
-      "id": "components_bookingmanager_roomselection",
-      "community": 4,
-      "norm_label": "roomselection"
-    },
-    {
-      "label": "BookingSection()",
-      "file_type": "code",
-      "source_file": "src/components/BookingManager.tsx",
-      "source_location": "L22",
-      "id": "components_bookingmanager_bookingsection",
-      "community": 4,
-      "norm_label": "bookingsection()"
-    },
-    {
-      "label": "WalkInBookingModal.tsx",
-      "file_type": "code",
-      "source_file": "src/components/WalkInBookingModal.tsx",
-      "source_location": "L1",
-      "id": "src_components_walkinbookingmodal_tsx",
-      "community": 4,
-      "norm_label": "walkinbookingmodal.tsx"
-    },
-    {
-      "label": "Room",
-      "file_type": "code",
-      "source_file": "src/components/WalkInBookingModal.tsx",
-      "source_location": "L5",
-      "id": "components_walkinbookingmodal_room",
-      "community": 4,
-      "norm_label": "room"
-    },
-    {
-      "label": "WalkInBookingModalProps",
-      "file_type": "code",
-      "source_file": "src/components/WalkInBookingModal.tsx",
-      "source_location": "L14",
-      "id": "components_walkinbookingmodal_walkinbookingmodalprops",
-      "community": 4,
-      "norm_label": "walkinbookingmodalprops"
-    },
-    {
-      "label": "WalkInBookingModal()",
-      "file_type": "code",
-      "source_file": "src/components/WalkInBookingModal.tsx",
-      "source_location": "L20",
-      "id": "components_walkinbookingmodal_walkinbookingmodal",
-      "community": 4,
-      "norm_label": "walkinbookingmodal()"
     },
     {
       "label": "AccommodationsView.tsx",
@@ -997,7 +952,7 @@
       "label": "VerificationsView()",
       "file_type": "code",
       "source_file": "src/components/admin/VerificationsView.tsx",
-      "source_location": "L260",
+      "source_location": "L258",
       "id": "admin_verificationsview_verificationsview",
       "community": 4,
       "norm_label": "verificationsview()"
@@ -1033,7 +988,7 @@
       "label": "Contact()",
       "file_type": "code",
       "source_file": "src/components/sections/Contact.tsx",
-      "source_location": "L4",
+      "source_location": "L5",
       "id": "sections_contact_contact",
       "community": 1,
       "norm_label": "contact()"
@@ -1062,7 +1017,7 @@
       "source_file": "src/components/sections/GuestGallery.tsx",
       "source_location": "L1",
       "id": "src_components_sections_guestgallery_tsx",
-      "community": 6,
+      "community": 1,
       "norm_label": "guestgallery.tsx"
     },
     {
@@ -1071,7 +1026,7 @@
       "source_file": "src/components/sections/GuestGallery.tsx",
       "source_location": "L5",
       "id": "sections_guestgallery_responsivegallery",
-      "community": 6,
+      "community": 1,
       "norm_label": "responsivegallery()"
     },
     {
@@ -1080,7 +1035,7 @@
       "source_file": "src/components/sections/GuestGallery.tsx",
       "source_location": "L24",
       "id": "sections_guestgallery_guestgallery",
-      "community": 6,
+      "community": 1,
       "norm_label": "guestgallery()"
     },
     {
@@ -1150,7 +1105,7 @@
       "label": "Reviews()",
       "file_type": "code",
       "source_file": "src/components/sections/Reviews.tsx",
-      "source_location": "L5",
+      "source_location": "L4",
       "id": "sections_reviews_reviews",
       "community": 6,
       "norm_label": "reviews()"
@@ -1168,7 +1123,7 @@
       "label": "Rooms()",
       "file_type": "code",
       "source_file": "src/components/sections/Rooms.tsx",
-      "source_location": "L5",
+      "source_location": "L6",
       "id": "sections_rooms_rooms",
       "community": 6,
       "norm_label": "rooms()"
@@ -1192,6 +1147,24 @@
       "norm_label": "stats()"
     },
     {
+      "label": "StickyGridScroll.tsx",
+      "file_type": "code",
+      "source_file": "src/components/sections/StickyGridScroll.tsx",
+      "source_location": "L1",
+      "id": "src_components_sections_stickygridscroll_tsx",
+      "community": 6,
+      "norm_label": "stickygridscroll.tsx"
+    },
+    {
+      "label": "StickyGridScroll()",
+      "file_type": "code",
+      "source_file": "src/components/sections/StickyGridScroll.tsx",
+      "source_location": "L7",
+      "id": "sections_stickygridscroll_stickygridscroll",
+      "community": 6,
+      "norm_label": "stickygridscroll()"
+    },
+    {
       "label": "StickyScroll.tsx",
       "file_type": "code",
       "source_file": "src/components/sections/StickyScroll.tsx",
@@ -1204,7 +1177,7 @@
       "label": "StickyScroll()",
       "file_type": "code",
       "source_file": "src/components/sections/StickyScroll.tsx",
-      "source_location": "L5",
+      "source_location": "L7",
       "id": "sections_stickyscroll_stickyscroll",
       "community": 6,
       "norm_label": "stickyscroll()"
@@ -1460,6 +1433,78 @@
       "id": "gemini_workflows_lead_generation_enrichment_md_workflows_lead_generation_enrichment_workflow_steps",
       "community": 10,
       "norm_label": "workflow steps"
+    },
+    {
+      "label": "BookingManager.tsx",
+      "file_type": "code",
+      "source_file": "src/components/BookingManager.tsx",
+      "source_location": "L1",
+      "community": 4,
+      "norm_label": "bookingmanager.tsx",
+      "id": "src_components_bookingmanager_tsx"
+    },
+    {
+      "label": "Room",
+      "file_type": "code",
+      "source_file": "src/components/BookingManager.tsx",
+      "source_location": "L6",
+      "community": 4,
+      "norm_label": "room",
+      "id": "components_bookingmanager_room"
+    },
+    {
+      "label": "RoomSelection",
+      "file_type": "code",
+      "source_file": "src/components/BookingManager.tsx",
+      "source_location": "L17",
+      "community": 4,
+      "norm_label": "roomselection",
+      "id": "components_bookingmanager_roomselection"
+    },
+    {
+      "label": "BookingSection()",
+      "file_type": "code",
+      "source_file": "src/components/BookingManager.tsx",
+      "source_location": "L22",
+      "community": 4,
+      "norm_label": "bookingsection()",
+      "id": "components_bookingmanager_bookingsection"
+    },
+    {
+      "label": "WalkInBookingModal.tsx",
+      "file_type": "code",
+      "source_file": "src/components/WalkInBookingModal.tsx",
+      "source_location": "L1",
+      "community": 4,
+      "norm_label": "walkinbookingmodal.tsx",
+      "id": "src_components_walkinbookingmodal_tsx"
+    },
+    {
+      "label": "Room",
+      "file_type": "code",
+      "source_file": "src/components/WalkInBookingModal.tsx",
+      "source_location": "L5",
+      "community": 4,
+      "norm_label": "room",
+      "id": "components_walkinbookingmodal_room"
+    },
+    {
+      "label": "WalkInBookingModalProps",
+      "file_type": "code",
+      "source_file": "src/components/WalkInBookingModal.tsx",
+      "source_location": "L14",
+      "community": 4,
+      "norm_label": "walkinbookingmodalprops",
+      "id": "components_walkinbookingmodal_walkinbookingmodalprops"
+    },
+    {
+      "label": "WalkInBookingModal()",
+      "file_type": "code",
+      "source_file": "src/components/WalkInBookingModal.tsx",
+      "source_location": "L20",
+      "community": 4,
+      "norm_label": "walkinbookingmodal()",
+      "id": "components_walkinbookingmodal_walkinbookingmodal"
     },
     {
       "label": "AdminLogin()",
@@ -1734,6 +1779,16 @@
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "golden_8_resort_package_dependencies",
+      "target": "golden_8_resort_package_dependencies_gsap_react"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L13",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "golden_8_resort_package_dependencies",
       "target": "golden_8_resort_package_dependencies_supabase_supabase_js"
     },
     {
@@ -1755,6 +1810,16 @@
       "confidence_score": 1.0,
       "source": "golden_8_resort_package_dependencies",
       "target": "golden_8_resort_package_dependencies_framer_motion"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L17",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "golden_8_resort_package_dependencies",
+      "target": "golden_8_resort_package_dependencies_gsap"
     },
     {
       "relation": "contains",
@@ -2397,6 +2462,16 @@
       "target": "golden_8_resort_vercel_rewrites"
     },
     {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "vercel.json",
+      "source_location": "L11",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "vercel_json",
+      "target": "golden_8_resort_vercel_headers"
+    },
+    {
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -2417,17 +2492,6 @@
       "confidence_score": 1.0,
       "source": "src_admin_tsx",
       "target": "lib_supabase_supabase"
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/Admin.tsx",
-      "source_location": "L4",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_admin_tsx",
-      "target": "src_components_walkinbookingmodal_tsx"
     },
     {
       "relation": "imports_from",
@@ -2504,6 +2568,17 @@
       "confidence_score": 1.0,
       "source": "src_main_tsx",
       "target": "src_admin_tsx"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/Admin.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_admin_tsx",
+      "target": "src_components_walkinbookingmodal_tsx"
     },
     {
       "relation": "contains",
@@ -2628,11 +2703,11 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "src/App.tsx",
-      "source_location": "L11",
+      "source_location": "L13",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "src_app_tsx",
-      "target": "src_components_sections_guestgallery_tsx"
+      "target": "src_components_sections_stickygridscroll_tsx"
     },
     {
       "relation": "imports_from",
@@ -2644,28 +2719,6 @@
       "confidence_score": 1.0,
       "source": "src_app_tsx",
       "target": "src_components_sections_contact_tsx"
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/App.tsx",
-      "source_location": "L2",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_app_tsx",
-      "target": "src_components_bookingmanager_tsx"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/App.tsx",
-      "source_location": "L2",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_app_tsx",
-      "target": "components_bookingmanager_bookingsection"
     },
     {
       "relation": "imports_from",
@@ -2698,6 +2751,39 @@
       "confidence_score": 1.0,
       "source": "src_main_tsx",
       "target": "src_app_tsx"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/App.tsx",
+      "source_location": "L11",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_app_tsx",
+      "target": "src_components_sections_guestgallery_tsx"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/App.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_app_tsx",
+      "target": "src_components_bookingmanager_tsx"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/App.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_app_tsx",
+      "target": "components_bookingmanager_bookingsection"
     },
     {
       "relation": "imports_from",
@@ -2871,110 +2957,6 @@
       "confidence_score": 1.0,
       "source": "src_app_tsx",
       "target": "src_app_footer"
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/components/BookingManager.tsx",
-      "source_location": "L4",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_components_bookingmanager_tsx",
-      "target": "src_lib_supabase_ts"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/components/BookingManager.tsx",
-      "source_location": "L4",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_components_bookingmanager_tsx",
-      "target": "lib_supabase_supabase"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/components/BookingManager.tsx",
-      "source_location": "L6",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_components_bookingmanager_tsx",
-      "target": "components_bookingmanager_room"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/components/BookingManager.tsx",
-      "source_location": "L17",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_components_bookingmanager_tsx",
-      "target": "components_bookingmanager_roomselection"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/components/BookingManager.tsx",
-      "source_location": "L22",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_components_bookingmanager_tsx",
-      "target": "components_bookingmanager_bookingsection"
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/components/WalkInBookingModal.tsx",
-      "source_location": "L2",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_components_walkinbookingmodal_tsx",
-      "target": "src_lib_supabase_ts"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/components/WalkInBookingModal.tsx",
-      "source_location": "L2",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_components_walkinbookingmodal_tsx",
-      "target": "lib_supabase_supabase"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/components/WalkInBookingModal.tsx",
-      "source_location": "L5",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_components_walkinbookingmodal_tsx",
-      "target": "components_walkinbookingmodal_room"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/components/WalkInBookingModal.tsx",
-      "source_location": "L13",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_components_walkinbookingmodal_tsx",
-      "target": "components_walkinbookingmodal_walkinbookingmodalprops"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/components/WalkInBookingModal.tsx",
-      "source_location": "L19",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_components_walkinbookingmodal_tsx",
-      "target": "components_walkinbookingmodal_walkinbookingmodal"
     },
     {
       "relation": "imports_from",
@@ -3335,6 +3317,17 @@
       "target": "data_resortdata_rooms"
     },
     {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/sections/Rooms.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_components_sections_rooms_tsx",
+      "target": "data_resortdata_room"
+    },
+    {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/components/sections/Rooms.tsx",
@@ -3353,6 +3346,38 @@
       "confidence_score": 1.0,
       "source": "src_components_sections_stats_tsx",
       "target": "sections_stats_stats"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/sections/StickyGridScroll.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "src_components_sections_stickygridscroll_tsx",
+      "target": "src_data_resortdata_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/sections/StickyGridScroll.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_components_sections_stickygridscroll_tsx",
+      "target": "data_resortdata_galleryitems"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/sections/StickyGridScroll.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_components_sections_stickygridscroll_tsx",
+      "target": "sections_stickygridscroll_stickygridscroll"
     },
     {
       "relation": "imports_from",
@@ -3517,6 +3542,50 @@
       "target": "lib_supabase_supabase"
     },
     {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/BookingManager.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_components_bookingmanager_tsx",
+      "target": "src_lib_supabase_ts"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/WalkInBookingModal.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_components_walkinbookingmodal_tsx",
+      "target": "src_lib_supabase_ts"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/BookingManager.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_components_bookingmanager_tsx",
+      "target": "lib_supabase_supabase"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/WalkInBookingModal.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_components_walkinbookingmodal_tsx",
+      "target": "lib_supabase_supabase"
+    },
+    {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": ".agent/workflows/lead-generation-enrichment.md",
@@ -3605,8 +3674,68 @@
       "confidence_score": 1.0,
       "source": "gemini_workflows_lead_generation_enrichment_md_workflows_lead_generation_enrichment_local_lead_generation_and_data_enrichment",
       "target": "gemini_workflows_lead_generation_enrichment_md_workflows_lead_generation_enrichment_workflow_steps"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/BookingManager.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_components_bookingmanager_tsx",
+      "target": "components_bookingmanager_room"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/BookingManager.tsx",
+      "source_location": "L17",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_components_bookingmanager_tsx",
+      "target": "components_bookingmanager_roomselection"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/BookingManager.tsx",
+      "source_location": "L22",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_components_bookingmanager_tsx",
+      "target": "components_bookingmanager_bookingsection"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/WalkInBookingModal.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_components_walkinbookingmodal_tsx",
+      "target": "components_walkinbookingmodal_room"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/WalkInBookingModal.tsx",
+      "source_location": "L13",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_components_walkinbookingmodal_tsx",
+      "target": "components_walkinbookingmodal_walkinbookingmodalprops"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/WalkInBookingModal.tsx",
+      "source_location": "L19",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_components_walkinbookingmodal_tsx",
+      "target": "components_walkinbookingmodal_walkinbookingmodal"
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "3b196ba56bd469fdd4f9a6ba9c3d662f4c58bb33"
+  "built_at_commit": "11ee518a4ccfc7c732f8fed0d5ec54cf938dee07"
 }

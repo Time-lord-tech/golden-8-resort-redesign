@@ -24,11 +24,7 @@ export default function Rooms() {
   return (
     <section id="rooms" className="py-16 md:py-32 px-4 sm:px-6 bg-[--color-cream]">
       <div className="max-w-7xl mx-auto">
-        <div className="mb-10 md:mb-20">
-          <span className="inline-flex items-center gap-2 text-yellow-700 text-[11px] uppercase tracking-[0.3em] font-bold mb-6">
-            <span className="w-8 h-px bg-yellow-700" />
-            Accommodations &amp; Rates
-          </span>
+        <div className="mb-10 md:mb-16">
           <h2 className="font-serif text-3xl sm:text-4xl md:text-5xl font-bold leading-tight text-[--color-ocean-deep] max-w-xl">
             Find your perfect stay.
           </h2>
@@ -38,12 +34,11 @@ export default function Rooms() {
           {rooms.map((room, i) => (
             <motion.article
               key={room.title}
-              initial={{ opacity: 0, y: 36 }}
+              initial={{ opacity: 0, y: 28 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              transition={{ delay: i * 0.08, duration: 0.65, ease: [0.76, 0, 0.24, 1] }}
-              whileHover={{ y: -5 }}
-              className="bg-white rounded-[2.5rem] overflow-hidden group border border-[#0A2540]/8"
+              transition={{ delay: i * 0.08, duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
+              className="bg-white rounded-[2rem] overflow-hidden group border border-[#0A2540]/10"
               style={{ boxShadow: '0 6px 24px -8px rgba(10,37,64,0.1)' }}
             >
               <div className="h-52 sm:h-64 overflow-hidden relative">
@@ -53,45 +48,51 @@ export default function Rooms() {
                   width={900}
                   height={600}
                   loading="lazy"
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />
-                <div className="absolute top-4 right-4 sm:top-6 sm:right-6 bg-[#FBBF24] text-[#0A2540] px-3.5 py-1.5 sm:px-4 sm:py-2 rounded-xl font-bold text-base sm:text-lg shadow-xl">
-                  {room.price}
-                  <span className="text-[11px] sm:text-xs font-semibold text-[#0A2540]/80">/night</span>
-                </div>
               </div>
-              <div className="p-5 sm:p-8">
-                <div className="flex items-start justify-between mb-4">
+              <div className="p-6 sm:p-8">
+                <div className="flex items-baseline justify-between gap-4 mb-4">
                   <div>
-                    <h3 className="font-serif text-2xl font-bold text-[--color-ocean-deep]">{room.title}</h3>
+                    <h3 className="font-serif text-2xl font-bold text-[--color-ocean-deep]">
+                      {room.title}
+                    </h3>
                     <div className="flex items-center gap-2 mt-1 text-slate-600 text-sm font-medium">
                       <Users size={14} />
                       <span>{room.pax}</span>
                     </div>
                   </div>
+                  <div className="text-right shrink-0">
+                    <span className="font-serif text-xl font-bold text-[--color-ocean-deep] tabular-nums">
+                      {room.price}
+                    </span>
+                    <span className="text-sm text-slate-600"> / night</span>
+                  </div>
                 </div>
-                <div className="grid grid-cols-2 gap-2 mb-7">
+
+                <div className="grid grid-cols-2 gap-2 mb-7 border-y border-[#0A2540]/10 py-4">
                   {room.features.map((f) => (
-                    <div key={f} className="flex items-center gap-2 text-sm text-slate-700">
-                      <span className="w-1.5 h-1.5 rounded-full bg-amber-500 flex-shrink-0" />
+                    <div key={f} className="text-sm text-slate-700">
                       {f}
                     </div>
                   ))}
                 </div>
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+
+                <div className="flex flex-wrap items-center justify-between gap-4">
                   <button
                     type="button"
                     onClick={() => openRoomDialog(room)}
-                    className="w-full min-h-[48px] inline-flex items-center justify-center gap-2 border-2 border-[#0A2540]/20 text-[#0A2540] py-3 rounded-2xl font-bold hover:border-[#0A2540] transition-colors cursor-pointer"
+                    className="min-h-[44px] text-sm font-semibold text-[#0A2540]/80 hover:text-[#0A2540] transition-colors cursor-pointer"
                   >
-                    Room Details
+                    View room details
                   </button>
                   <a
                     href="tel:09552916249"
                     aria-label={`Call 0955-291-6249 to reserve ${room.title}`}
-                    className="w-full min-h-[48px] inline-flex items-center justify-center gap-2 bg-[#FBBF24] text-[#0A2540] py-3 rounded-2xl font-bold hover:bg-[#fcd34d] transition-colors"
+                    className="min-h-[48px] px-6 inline-flex items-center justify-center gap-2 bg-[#FBBF24] text-[#0A2540] rounded-2xl font-bold text-sm hover:bg-[#fcd34d] transition-colors"
                   >
-                    Call to Reserve <ArrowRight size={16} />
+                    <span>Call to reserve</span>
+                    <ArrowRight size={16} />
                   </a>
                 </div>
               </div>
@@ -100,7 +101,6 @@ export default function Rooms() {
         </div>
       </div>
 
-      {/* Native Top-Layer Room Details Modal */}
       <dialog
         ref={dialogRef}
         closedby="any"
@@ -117,15 +117,15 @@ export default function Rooms() {
           <div className="p-6 sm:p-8">
             <div className="flex items-start justify-between gap-4 border-b border-white/15 pb-4">
               <div>
-                <p className="text-xs uppercase tracking-[0.2em] text-[#FBBF24] font-semibold">
-                  {selectedRoom.pax} · {selectedRoom.price} / night
-                </p>
                 <h3
                   id="g8-room-dialog-title"
-                  className="font-serif text-2xl sm:text-3xl font-bold text-white mt-1"
+                  className="font-serif text-2xl sm:text-3xl font-bold text-white"
                 >
                   {selectedRoom.title}
                 </h3>
+                <p className="text-sm text-[#FBBF24] font-medium mt-1 tabular-nums">
+                  {selectedRoom.pax} · {selectedRoom.price} / night
+                </p>
               </div>
               <button
                 type="button"
@@ -146,10 +146,10 @@ export default function Rooms() {
             </div>
 
             <div className="mt-5">
-              <h4 className="text-xs uppercase tracking-[0.2em] text-[#FBBF24] font-semibold mb-3">
-                Included Features &amp; Amenities
+              <h4 className="text-sm text-[#FBBF24] font-semibold mb-3">
+                Included features and amenities
               </h4>
-              <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-sm text-white/90">
+              <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-base text-white/90">
                 {selectedRoom.features.map((feat) => (
                   <li key={feat} className="flex items-center gap-2">
                     <CheckCircle2 size={16} className="text-[#FBBF24] shrink-0" />
@@ -163,9 +163,9 @@ export default function Rooms() {
               <a
                 href="#contact"
                 onClick={closeRoomDialog}
-                className="min-h-[46px] px-5 rounded-xl border border-white/25 text-sm font-semibold text-white inline-flex items-center justify-center hover:border-[#FBBF24] transition-colors"
+                className="min-h-[44px] text-sm font-semibold text-white/80 hover:text-white inline-flex items-center transition-colors"
               >
-                Send Inquiry
+                Send inquiry instead
               </a>
               <a
                 href="tel:09552916249"
